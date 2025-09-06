@@ -1,18 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <title>Chat App</title>
-  <link rel="stylesheet" href="/tachyons.min.css">
-  <link rel="stylesheet" href="/chat.css">
-  <body>
-    <div id="messages">
-      <h4>Chat Messages</h4>
-    </div>
-    <form id="form">
-      <input
-      id="input"
-      type="text"
-      placeholder="Your message...">
-      </form>
-    <script src='/chat.js'></script>
-  </body>
+<meta charset="utf-8" />
+<title>Chat</title>
+<style>
+body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:20px}
+#messages{border:1px solid #ccc;padding:10px;height:260px;overflow:auto;margin-bottom:10px}
+form{display:flex;gap:8px}
+input,button{padding:8px}
+</style>
+<h1>Chatting App</h1>
+<div id="messages"></div>
+<form id="form">
+  <input id="input" placeholder="message" required />
+  <button>Send</button>
+</form>
+<script src="chat.js"></script>
 </html>

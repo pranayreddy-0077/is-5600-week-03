@@ -1,18 +1,19 @@
 {
-  "name": "nodejs",
+  "name": "lab03-node-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Lab 03 Node API",
+  "main": "app.js",
+  "type": "commonjs",
   "scripts": {
-    "start": "nodemon app.js",
+    "start": "node app.js",
+    "dev": "nodemon app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "dependencies": {
-    "@types/node": "^18.0.6",
-    "node-fetch": "^3.2.6",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
     "nodemon": "^3.1.0"
   }
 }
